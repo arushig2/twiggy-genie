@@ -1,0 +1,6 @@
+FastAPI	
+Uvicorn	
+SQLAlchemy	
+Alembic	
+psycopg	
+python-dotenv
